@@ -700,7 +700,7 @@ public class Resolucion {
 				}
 				String[] partes = arreglo3[j].split(";");
 				String nombres = partes[0];
-				if(usuario.equals(nombres)) {
+				if(usuario.equalsIgnoreCase(nombres)) {
 					 actividades = partes[3];
 					if(unicos[i].equals(actividades)) {
 						int duracion = Integer.parseInt(partes[2]);
